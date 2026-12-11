@@ -1,0 +1,164 @@
+{
+  "nombre": "Biblioteca Municipal Joanot Martorell",
+  "año de fundación": 1994,
+  "calle": "Calle Mayor 27",
+  "Ciudad": "Gandia",
+  "codigo postal": "46700"
+,
+  "Coordenadas": {
+    "latitud": 38.968,
+    "longitud": -0.1810
+},
+"horario": {
+    "abrir": "20:30",
+    "cerrar": "21:00",
+    "dias prestamo": 21,
+    "abiertofestivos": true
+},
+"Bibliotecarios": [
+    {
+      "nombre": "Carmen Soler",
+      "apellido": "Sala juvenil",
+        "numero de empleado": "B-2001",
+        "Turnos":[
+            "lunes",
+            "miercoles"
+        ],
+         "correo": "carmen.soler@bibliogandia.es",
+         "telefono": "+34600111222"
+    },
+    {
+      "nombre": "Andres Pastor",
+      "apellido": "Fonoteca",
+        "numero de empleado": "B-2002",
+        "Turnos":[
+            "martes",
+            "jueves",
+            "viernes"
+        ],
+         "correo": "andres.pastor@bibliogandia.es",
+         "telefono": "+34600333444"
+    },
+    {
+      "nombre": "Marta Gil",
+      "apellido": "Fonto antigua",
+        "numero de empleado": "B-2003",
+        "Turnos":[
+            "miercoles",
+            "viernes"
+        ],
+         "correo": "marta.gil@bibliogandia.es",
+         "telefono": "+34600555666"
+    }
+ ],
+ "Socios": [
+    {
+      "nombre": "Irene Calabuig",
+      "Fecha de nacimiento": "1979-02-11",
+        "Carnet":{
+         "tipo": "Adulto",
+         "numero": "SOC-4408"   
+        },
+        "Intereses": [
+            "misterio",
+            "poesía"
+        ]
+    },
+    {
+      "nombre": "Jaume Tormo",
+      "Fecha de nacimiento": "1951-08-27",
+        "Carnet": null,
+        "Intereses": [
+            "teatro"
+        ]
+    },
+    {
+      "nombre": "Carles ibañez",
+      "Fecha de nacimiento": "2009-05-14",
+        "Carnet":{
+         "tipo": "Juvenli",
+         "numero": "SOC-9023"   
+        },
+        "Intereses": [
+            "misterio",
+            "poesía"
+        ]
+    }
+    ],
+    "Historical de lecturas de cada socio": [
+        {
+            "socio id": 1,
+            "fecha": "2026-02-14",
+            "género": "misterio",
+            "libro": "La casa del faro",
+            "autor": "Elvira Soriano",
+            "paginas": 228
+        },
+         {
+            "socio id": 1,
+            "fecha": "2026-05-03",
+            "género": "Poesía",
+            "libro": "Versos de agua",
+            "autor": "Clara Esteve",
+            "paginas": 112
+        },
+         {
+            "socio id": 2,
+            "fecha": "2026-04-19",
+            "género": "teatro",
+            "libro": "telon de fondo",
+            "autor": "Rafael Penades",
+            "paginas": 176
+        },
+         {
+            "socio id": 3,
+            "fecha": "2026-08-25",
+            "género": "fantasia",
+            "libro": "El bossque de cristal",
+            "autor": "Noa Ferrando",
+            "paginas": 224
+        }
+    ],
+    "Prestamos": [
+        {
+            "id": 1,
+            "socio id": 2,
+            "bibliotecario id": 3,
+            "fecah": "2026-10-12T10:15:00",
+            "devuelto": true,
+            "notas": "Ampliacion de plazo"
+        },
+            {
+            "id": 2,
+            "socio id": 1,
+            "bibliotecario id": 1,
+            "fecah": "2026-10-13T16:30:00",
+            "devuelto": true,
+            "notas": null
+        },
+            {
+            "id": 3,
+            "socio id": 3,
+            "bibliotecario id": 2,
+            "fecah": "2026-10-16T12:00:00",
+            "devuelto": false,
+            "notas": "Pendiente de devolver"
+        },
+            {
+            "id": 4,
+            "socio id": 1,
+            "bibliotecario id": 3,
+            "fecah": "2026-10-15T09:45:00",
+            "devuelto": false,
+            "notas": "Reserva de novedad"
+        },
+            {
+            "id": 5,
+            "socio id": 2,
+            "bibliotecario id": 2,
+            "fecah": "2026-10-20T18:00:00",
+            "devuelto": true,
+            "notas": null
+        }
+    ]
+}
