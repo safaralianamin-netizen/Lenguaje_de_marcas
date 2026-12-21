@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task API - Documentación</title>
+</head>
+<body>
+
+    <header>
+        <h1>Task API - Documentación</h1>
+        <p>Bienvenido a la documentación oficial de <strong>Task API</strong>, una interfaz REST diseñada para crear, consultar, actualizar y eliminar tareas de forma sencilla y segura.</p>
+    </header>
+
+    <main>
+        <section id="endpoints">
+            <h2>Endpoints disponibles</h2>
+            <ul>
+                <li><code>GET /tasks</code></li>
+                <li><code>GET /tasks/{id}</code></li>
+                <li><code>POST /tasks</code></li>
+                <li><code>PUT /tasks/{id}</code></li>
+                <li><code>DELETE /tasks/{id}</code></li>
+            </ul>
+        </section>
+
+        <section id="pasos">
+            <h2>Pasos para realizar una petición</h2>
+            <ol>
+                <li>Obtener el token de autenticación.</li>
+                <li>Crear la petición HTTP.</li>
+                <li>Añadir las cabeceras necesarias.</li>
+                <li>Enviar la petición.</li>
+                <li>Procesar la respuesta.</li>
+            </ol>
+        </section>
+
+        <section id="parametros">
+            <h2>Parámetros</h2>
+            <dl>
+                <dt><code>id</code></dt>
+                <dd>Identificador único numérico o alfanumérico asignado automáticamente a cada tarea.</dd>
+
+                <dt><code>title</code></dt>
+                <dd>Cadena de texto que describe el título o nombre principal de la tarea.</dd>
+
+                <dt><code>completed</code></dt>
+                <dd>Valor booleano (<code>true</code> o <code>false</code>) que indica si la tarea ha sido finalizada.</dd>
+
+                <dt><code>createdAt</code></dt>
+                <dd>Fecha y hora exactas en las que se registró la tarea en el sistema (formato ISO 8601).</dd>
+            </dl>
+        </section>
+
+        <section id="estructura-datos">
+            <h2>Ejemplo de estructura de datos</h2>
+            <ul>
+                <li>Task
+                    <ul>
+                        <li>Identificación
+                            <ul>
+                                <li><code>id</code></li>
+                            </ul>
+                        </li>
+                        <li>Información
+                            <ul>
+                                <li><code>title</code></li>
+                                <li><code>completed</code></li>
+                            </ul>
+                        </li>
+                        <li>Fecha
+                            <ul>
+                                <li><code>createdAt</code></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Task API. Documentación técnica oficial.</p>
+    </footer>
+
+</body>
+</html>
